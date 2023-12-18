@@ -30,5 +30,6 @@ The summaries printed in the command line are available in the *bad.log* file.
 # Result Files
 ## Result File
 ## SHAP Summary Plot
-![image](https://github.com/wiegertj/BAD/assets/48835164/83ba8907-b521-4b09-b464-f9cb7a5dddbb)
+
+![BAD_output_taxon10_shapley_plot](https://github.com/wiegertj/BAD/assets/48835164/3404fbfa-bf04-4062-bf4c-5faa92f4d694)
 
