@@ -18,14 +18,17 @@ During execution BAD will print something similar to this:
 ```
 This is a summary of the Shapley analysis. It boils down how we obtain the prediction based on the base value (base difficulty). To provide a quick overview BAD summarizes the Shapley values into four groups:
 
-* Tree space features: Summarizes the features extracted from the parsimony (bootstrap) starting trees.
-* Invariant site features: Summarizes how well the query sequence matches invariant sites of the MSA. 
-* Query/MSA similarity features: Summarizes the similarity between the query sequence and the MSA sequences
-* Tree and MSA features: Summarizes features based on tree and MSA properties.
+* **Tree space features**: summarizes the features extracted from the parsimony (bootstrap) starting trees.
+* **Invariant site features**: summarizes how well the query sequence matches invariant sites of the MSA. 
+* **Query/MSA similarity features**: summarizes the similarity between the query sequence and the MSA sequences
+* **Tree and MSA features**: summarizes features based on tree and MSA properties.
 
 This summary might e.g. help to identify if the placement difficulty depends only on the MSA/Tree features and the tree space (first and fourth group) or if the query sequence relation to the MSA influences it (second and third group).
 
-
+The summaries printed in the command line are available in the *bad.log* file.
 
 # Result Files
+## Result File
+## SHAP Summary Plot
+![image](https://github.com/wiegertj/BAD/assets/48835164/83ba8907-b521-4b09-b464-f9cb7a5dddbb)
 
