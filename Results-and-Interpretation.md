@@ -27,8 +27,9 @@ This summary might e.g. help to identify if the placement difficulty depends onl
 
 The summaries printed in the command line are available in the *bad.log* file.
 
-# Result Files
+# Results
 ## Result File
+The results file called OUTPUT_NAME_result.csv provide the difficulties for each sequence in the query file.
 ## SHAP Summary Plot
 
 ![BAD_output_taxon10_shapley_plot](https://github.com/wiegertj/BAD/assets/48835164/3404fbfa-bf04-4062-bf4c-5faa92f4d694)
