@@ -16,6 +16,16 @@ During execution BAD will print something similar to this:
 
         0.391 (Base value) + 0.123 (Shapley values) = 0.514
 ```
+This is a summary of the Shapley analysis. It boils down how we obtain the prediction based on the base value (base difficulty). To provide a quick overview BAD summarizes the Shapley values into four groups:
+
+* Tree space features: Summarizes the features extracted from the parsimony (bootstrap) starting trees.
+* Invariant site features: Summarizes how well the query sequence matches invariant sites of the MSA. 
+* Query/MSA similarity features: Summarizes the similarity between the query sequence and the MSA sequences
+* Tree and MSA features: Summarizes features based on tree and MSA properties.
+
+This summary might e.g. help to identify if the placement difficulty depends only on the MSA/Tree features and the tree space (first and fourth group) or if the query sequence relation to the MSA influences it (second and third group).
+
+
 
 # Result Files
 
