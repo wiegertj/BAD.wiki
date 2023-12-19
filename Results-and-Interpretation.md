@@ -52,5 +52,7 @@ The summaries printed in the command line are available in the *bad.log* file.
 The results file called ```OUTPUT_NAME_result.csv``` provides the difficulties for each sequence in the query file.
 ## SHAP Summary Plot
 The SHAP summary plots are provided for each query sequence in the result folder. You can use them to get a more detailed and visual explanation of the predicted difficulties. They depict how the prediction moves from its base value to the predicted difficulty in dependence of the feature values. 
-![BAD_output_taxon10_shapley_plot](https://github.com/wiegertj/BAD/assets/48835164/3404fbfa-bf04-4062-bf4c-5faa92f4d694)
+
+![BAD_output_taxon10_shapley_plot](https://github.com/wiegertj/BAD/assets/48835164/3404fbfa-bf04-4062-bf4c-5faa92f4d694) 
+
 **Important**: Please make sure you understand how Shapley values are interpreted. An easy introduction to Shapley values: [https://christophm.github.io/interpretable-ml-book/shapley.html](Introduction SHAP)
