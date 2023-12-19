@@ -46,6 +46,7 @@ The summaries printed in the command line are available in the *bad.log* file.
   - Standard deviation branch length of the tree
   - Skewness of closeness centrality of the tree
  
+Note: The features of transversion fractions are always _-1_ for AA data
 
 # Results
 ## Result File
